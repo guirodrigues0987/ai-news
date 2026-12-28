@@ -33,3 +33,8 @@ with TTS and emails the episode - producing a podcast episode automatically.
 - Conventional Commits in English (see `CONTRIBUTING.md`).
 - Lint and format with Ruff before committing.
 - Prefer small, concrete, testable steps over theory.
+
+## Project status
+`docs/STATUS.md` holds the current state, what was ruled out and the next step. Update it at the end of a session and remove what is no longer true.
+
+@docs/STATUS.md
